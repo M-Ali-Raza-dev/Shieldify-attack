@@ -1,0 +1,6 @@
+# Shieldify Phase 1 — MITM Demo Requirements
+# Install with: pip install -r requirements.txt
+
+flask   # legit-server/server.py  +  attacker/dashboard.py
+scapy   # attacker/arp_spoof.py
+
